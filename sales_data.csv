@@ -1,0 +1,16 @@
+Date,Product,Category,Units,Unit_Price,City
+2026-08-01,Laptop,Electronics,2,70000,Bangalore
+2026-08-02,Mouse,Accessories,5,800,Mysore
+2026-08-03,Keyboard,Accessories,3,1500,Bangalore
+2026-08-04,Monitor,Electronics,2,18000,Hubli
+2026-08-05,Headphones,Audio,4,2500,Mysore
+2026-08-06,Laptop,Electronics,1,70000,Bangalore
+2026-08-07,Mouse,Accessories,8,800,Hubli
+2026-08-08,Speaker,Audio,,3500,Bangalore
+2026-08-09,Keyboard,Accessories,4,1500,Mysore
+2026-08-10,Monitor,Electronics,3,18000,Bangalore
+2026-08-11,Headphones,Audio,6,2500,Hubli
+2026-08-12,Laptop,Electronics,2,70000,Mysore
+2026-08-13,Mouse,Accessories,7,,Bangalore
+2026-08-14,Speaker,Audio,3,3500,Hubli
+2026-08-15,Monitor,Electronics,1,18000,Mysore
