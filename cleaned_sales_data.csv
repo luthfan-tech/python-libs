@@ -1,0 +1,13 @@
+Date,Product_Category,Units_Sold,Revenue,Region
+2026-01-15,Electronics,120,24000,North
+2026-01-18,Apparel,350,8750,South
+2026-01-20,Home Goods,85,4250,East
+2026-02-05,Electronics,150,30000,West
+2026-02-12,Apparel,420,10500,North
+2026-02-25,Home Goods,110,5500,South
+2026-03-02,Electronics,115,23000,East
+2026-03-15,Apparel,310,7750,West
+2026-03-22,Home Goods,140,7000,North
+2026-04-05,Electronics,190,38000,South
+2026-04-18,Apparel,290,7250,East
+2026-04-30,Home Goods,95,4750,West
