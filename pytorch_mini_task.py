@@ -1,4 +1,3 @@
-```python
 # ============================================================
 # PyTorch Mini Task — Linear Regression
 # ============================================================
@@ -142,4 +141,3 @@ with torch.no_grad():
 print(f"\nPrediction for x = 6: {prediction.item():.4f}")
 
 print("\nExpected value: approximately 25.0")
-```

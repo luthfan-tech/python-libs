@@ -1,0 +1,6 @@
+numpy
+pandas
+matplotlib
+torch
+# Optional: install jupyter to open and run the .ipynb notebooks
+# jupyter

@@ -1,4 +1,3 @@
-```python
 # ============================================================
 # PyTorch Practice — Day 4
 # ============================================================
@@ -152,4 +151,3 @@ device = torch.device(
 
 print("\nAvailable device:", device)
 print("CUDA available:", torch.cuda.is_available())
-```
