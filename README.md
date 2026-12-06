@@ -104,9 +104,3 @@ python-libs/
 ├── pytorch_practice.py          # 8 PyTorch tensor and autograd exercises
 └── pytorch_mini_task.py         # Linear regression training loop mini task
 ```
-
----
-
-## Screenshots / Demo
-
-- `TODO: Add screenshots of generated Matplotlib charts (e.g., revenue_by_category.png) and sample terminal outputs.`
