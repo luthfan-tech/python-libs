@@ -8,7 +8,7 @@ import pandas as pd
 
 
 # Load the CSV data
-df = pd.read_csv("sales_data.csv")
+df = pd.read_csv("matplotlib_sales_data.csv")
 
 
 # ============================================================

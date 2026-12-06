@@ -1,167 +1,112 @@
 # Python Libraries Learning Sprint
 
-A four-day hands-on learning sprint covering essential Python libraries for numerical computing, data analysis, visualisation, and introductory machine learning.
+A four-day hands-on learning sprint covering **NumPy**, **Pandas**, **Matplotlib**, and **PyTorch** through Jupyter notebook notes, standalone practice scripts, and small sample datasets.
 
-This repository documents what I practised, tested, and built while learning these tools. It is not meant to prove mastery of every library; it is a foundation-building project and a record of real progress.
-
----
-
-## 🎯 Sprint Goals
-
-This sprint focuses on learning how Python is used to:
-
-- Work efficiently with numerical data and multi-dimensional arrays.
-- Load, clean, explore, and analyse tabular datasets.
-- Create clear visualisations from data.
-- Understand tensors, automatic differentiation, and a basic machine-learning training workflow.
-- Build small practical exercises instead of only reading documentation.
+This repository documents what I practised and built while learning the basics of these libraries as a first-year B.Tech CSE student. It is a beginner foundation repository, not a complete reference or production codebase.
 
 ---
 
-## 📚 Libraries Covered
+## Features & Topics Covered
 
-### NumPy — Numerical Computing
-
-NumPy is used for working with efficient multi-dimensional arrays and numerical operations.
-
-Topics practised:
-
-- Array creation and properties: `shape`, `size`, `ndim`, and `dtype`
-- Indexing, slicing, and boolean filtering
-- Reshaping, flattening, and transposing arrays
-- Element-wise arithmetic
-- Aggregation operations: `sum()`, `mean()`, `min()`, and `max()`
-- Axis-based operations
-- Broadcasting concepts
-- Student-marks mini analysis
-
-**Mini task:** Analysed student marks using arrays, calculated summary statistics, and filtered data based on conditions.
-
-> NumPy broadcasting allows arithmetic between arrays with compatible shapes, treating smaller arrays as if they are expanded across the larger array where the shape rules allow it. [1719]
+- **Day 1 — NumPy (`numpy.ipynb`, `numpy_practice.py`, `numpy_mini_task.py`)**:
+  - Array creation (`array`, `arange`, `linspace`, `zeros`, `ones`) and properties (`shape`, `ndim`, `size`, `dtype`)
+  - Indexing, slicing, reshaping, flattening, element-wise arithmetic, aggregations, boolean filtering, and broadcasting
+  - Mini task: student marks analysis across 5 students and 3 subjects (totals, averages, highest scorer, subject averages, marks above 80, subject maximums)
+- **Day 2 — Pandas (`pandas.ipynb`, `pandas_sales_analysis.py`)**:
+  - `Series` and `DataFrame` basics, loading CSVs with `read_csv()`, inspecting with `head()`, `tail()`, `shape`, `columns`, `info()`, and `describe()`
+  - Column selection, `.iloc` / `.loc`, single and multi-condition filtering, missing-value detection (`isnull().sum()`) and filling (`fillna()`), creating a `Revenue` column, sorting, and `groupby()` aggregations by `Category` and `City`
+- **Day 3 — Matplotlib (`matplotlib.ipynb`, `matplotlib_practice.py`)**:
+  - Plotting daily revenue (line chart), revenue by category (bar chart), units vs. revenue (scatter plot), and revenue distribution (histogram)
+  - Chart labels, titles, legends, grid lines, figure sizing, and saving a chart to `revenue_by_category.png` via `plt.savefig()`
+- **Day 4 — PyTorch (`pytorch_basics.ipynb`, `pytorch_practice.py`, `pytorch_mini_task.py`)**:
+  - Tensor creation, properties, indexing, math, aggregations, NumPy ↔ PyTorch conversion, Autograd (`requires_grad=True`, `backward()`), and CPU/CUDA device check
+  - Mini task: linear regression (`nn.Linear(1, 1)`, `MSELoss`, `SGD`) trained for 1000 epochs on `y = 4x + 1`
 
 ---
 
-### Pandas — Data Analysis
+## Tech Stack
 
-Pandas is used for working with structured and tabular data through Series and DataFrames.
-
-Topics practised:
-
-- Creating and working with `Series` and `DataFrame` objects
-- Loading CSV files with `read_csv()`
-- Exporting data using `to_csv()`
-- Inspecting datasets with `head()`, `info()`, `describe()`, and `shape`
-- Selecting rows and columns
-- Filtering and sorting data
-- Detecting, filling, and removing missing values
-- Grouping data with `groupby()`
-- Aggregation operations such as `sum()`, `mean()`, and `count()`
-- Sales-data analysis and cleaned-dataset export
-
-**Mini task:** Cleaned a sales dataset, performed basic analysis, grouped records for summary statistics, and exported a cleaned CSV file.
-
-> In Pandas, `groupby()` follows a split-apply-combine approach: data is grouped by one or more keys, a function is applied, and the results are combined. [1709][1710]
+- **Language:** Python 3
+- **Libraries:** NumPy, Pandas, Matplotlib, PyTorch
+- **Formats:** Python scripts (`.py`), Jupyter Notebooks (`.ipynb`), CSV datasets (`.csv`)
 
 ---
 
-### Matplotlib — Data Visualisation
+## Setup & Run
 
-Matplotlib is used to turn data into readable charts and visual explanations.
+1. **Clone the repository and enter the folder:**
 
-Topics practised:
+   ```bash
+   git clone https://github.com/luthfan-tech/python-libs.git
+   cd python-libs
+   ```
 
-- Line charts
-- Bar charts
-- Scatter plots
-- Histograms
-- Labels, titles, legends, and grid lines
-- Figure size and layout adjustments
-- Saving charts as image files
+2. **Create and activate a virtual environment (recommended):**
 
-**Mini task:** Created visualisations from sample and analysed data, then saved them as reusable image files.
+   ```bash
+   python -m venv .venv
+   # Windows PowerShell:
+   .venv\Scripts\Activate.ps1
+   # macOS / Linux:
+   source .venv/bin/activate
+   ```
+
+3. **Install dependencies:**
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+   *(Optional)* Install Jupyter if you want to run the `.ipynb` notebooks in JupyterLab/Notebook instead of VS Code:
+
+   ```bash
+   pip install jupyter
+   ```
+
+4. **Run any script from the repository root** *(scripts load CSV files using relative paths)*:
+
+   ```bash
+   # Day 1 — NumPy
+   python numpy_practice.py
+   python numpy_mini_task.py
+
+   # Day 2 — Pandas
+   python pandas_sales_analysis.py
+
+   # Day 3 — Matplotlib (opens plot windows and saves revenue_by_category.png)
+   python matplotlib_practice.py
+
+   # Day 4 — PyTorch
+   python pytorch_practice.py
+   python pytorch_mini_task.py
+   ```
 
 ---
 
-### PyTorch — Introductory Deep Learning
-
-PyTorch is used for tensor computation and machine-learning workflows.
-
-Topics practised:
-
-- Tensor creation and basic tensor operations
-- Tensor shapes, dimensions, and data types
-- Indexing and slicing tensors
-- Converting between NumPy arrays and PyTorch tensors
-- CPU and GPU basics
-- Automatic differentiation with Autograd
-- Gradients and `requires_grad`
-- Loss functions and optimizers
-- Basic training loops
-- Linear-regression mini task
-
-**Mini task:** Built a small linear-regression workflow using tensors, a loss function, an optimizer, and a training loop.
-
-> PyTorch’s Autograd system computes gradients for tensors when `requires_grad=True`, which is central to optimisation during model training. [1708]
-
----
-
-## 🛠️ Projects and Exercises
-
-| Library | Hands-On Exercise |
-|---|---|
-| NumPy | Student-marks analysis using arrays, aggregation, and filtering |
-| Pandas | Sales-data analysis, missing-value handling, grouping, and CSV export |
-| Matplotlib | Line, bar, scatter, and histogram visualisations |
-| PyTorch | Tensor practice and a basic linear-regression training task |
-
----
-
-## 🧠 Key Learning Outcomes
-
-After completing this sprint, I gained hands-on exposure to:
-
-- Representing and transforming numerical data with NumPy arrays.
-- Loading, cleaning, filtering, grouping, and exporting tabular data with Pandas.
-- Creating basic charts with Matplotlib.
-- Working with tensors and understanding the role of gradients in PyTorch.
-- Following the basic machine-learning loop:
+## Project Structure
 
 ```text
-Data → Model → Prediction → Loss → Gradient → Optimizer Update → Repeat
+python-libs/
+├── .gitignore
+├── requirements.txt
+├── README.md
+├── numpy.ipynb                  # Day 1 notes and examples
+├── numpy_practice.py            # 15 NumPy practice exercises
+├── numpy_mini_task.py           # Student marks analysis mini task
+├── pandas.ipynb                 # Day 2 notes and examples
+├── pandas_sales_analysis.py     # 15 Pandas sales analysis exercises
+├── sales_data.csv               # Sample sales data used by pandas_sales_analysis.py
+├── cleaned_sales_data.csv       # Sample cleaned sales dataset (Product_Category, Units_Sold, Revenue, Region)
+├── matplotlib.ipynb             # Day 3 notes and examples
+├── matplotlib_practice.py       # 5 Matplotlib chart exercises
+├── matplotlib_sales_data.csv    # Sample sales data used by matplotlib_practice.py
+├── pytorch_basics.ipynb         # Day 4 notes and examples
+├── pytorch_practice.py          # 8 PyTorch tensor and autograd exercises
+└── pytorch_mini_task.py         # Linear regression training loop mini task
 ```
 
-- Writing small data-focused Python programs and documenting the results.
-
 ---
 
-## 📌 Learning Principles
+## Screenshots / Demo
 
-- Learn concepts by writing and running code.
-- Test examples with different values and datasets.
-- Keep notes in simple language.
-- Build small exercises before attempting bigger projects.
-- Do not claim mastery after a short sprint.
-- Return to these libraries later through real projects.
-- Commit meaningful work, notes, fixes, and improvements—not empty changes.
-
----
-
-## 🚀 Next Steps
-
-- Strengthen Python fundamentals: functions, files, OOP, and error handling.
-- Use NumPy and Pandas in larger data-analysis projects.
-- Build a small dashboard or reporting project with real datasets.
-- Learn data cleaning and exploratory data analysis in more depth.
-- Explore scikit-learn for classical machine learning.
-- Return to PyTorch after strengthening linear algebra, calculus, Python, and machine-learning fundamentals.
-- Apply these libraries to future CSE, automation, data, and cybersecurity-related projects.
-
----
-
-## Note
-
-This repository records a short learning sprint, not complete expertise in data science or deep learning.
-
-The purpose is to create a practical foundation: learn the basic tools, write real code, understand the workflow, and return later with stronger mathematics and programming knowledge.
-
-> **Real practice over passive watching. Understanding over copying. Consistency over perfection.**
+- `TODO: Add screenshots of generated Matplotlib charts (e.g., revenue_by_category.png) and sample terminal outputs.`
